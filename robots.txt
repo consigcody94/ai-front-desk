@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://consigcody94.github.io/ai-front-desk/sitemap.xml
